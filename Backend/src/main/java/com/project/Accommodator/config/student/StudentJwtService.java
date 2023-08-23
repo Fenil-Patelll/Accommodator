@@ -22,7 +22,7 @@ import java.util.function.Function;
 @Service
 public class StudentJwtService {
 
-  private static final String SECRET_KEY = "***REMOVED***";
+  private static final String SECRET_KEY = "";
 
   /**
 
