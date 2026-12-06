@@ -31,7 +31,7 @@ const MapComponent = ({ onClose }) => {
 
                 // Initialize Google Maps API
                 const googleMapsScript = document.createElement('script');
-                googleMapsScript.src = `https://maps.googleapis.com/maps/api/js?key=***REMOVED***&callback=initMap`;
+                googleMapsScript.src = `https://maps.googleapis.com/maps/api/js?key=${process.env.REACT_APP_GOOGLE_MAPS_API_KEY}&callback=initMap`;
                 googleMapsScript.async = true;
                 googleMapsScript.defer = true;
                 document.head.appendChild(googleMapsScript);
@@ -84,4 +84,3 @@ const MapComponent = ({ onClose }) => {
 
 export default MapComponent;
 
-//***REMOVED***
