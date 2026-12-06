@@ -7,7 +7,7 @@ path_to_smells = "smells/"
 smell_files = [f for f in os.listdir(path_to_smells) if os.path.isfile(os.path.join(path_to_smells,f)) and str(f).strip().endswith(".csv")]
 
 headers = {
-    "PRIVATE-TOKEN": "glpat-fU_zswD1GC7uQhmGLH-M"
+    "PRIVATE-TOKEN": os.environ["GITLAB_PRIVATE_TOKEN"]
 }
 for sf in smell_files:
 
